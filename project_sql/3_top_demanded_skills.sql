@@ -11,4 +11,4 @@ GROUP BY
     skills_dim.skill_id
 ORDER BY 
     demand_count DESC
-LIMIT 10;
+LIMIT 15;

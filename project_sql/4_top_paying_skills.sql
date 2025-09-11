@@ -30,11 +30,4 @@ Ubuntu: Employers still value strong Linux/OS-level expertise in managing data p
 Data-specific
 MongoDB: High salaries for NoSQL expertise in large-scale data systems.
 Cassandra: Another distributed DB, indicating continued demand in high-volume environments.
-
-
-Broader skill sets = higher pay: Many of these are not “traditional” data engineering skills, but rather cross-disciplinary (blockchain, backend, cloud DevOps, visualization).
-
-Specialization pays off: Rare skills appear in fewer postings, but employers pay a premium.
-
-Legacy vs. Modern: Unlike the frequency-based queries (where Python, SQL, Spark dominate), this list shows rarer, niche, or hybrid skills drive higher salaries.
 */
